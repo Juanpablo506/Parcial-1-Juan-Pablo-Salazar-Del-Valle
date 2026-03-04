@@ -1,0 +1,4 @@
+6.	Dado el listado de productos de repuestos de motos que tiene Yamaha que presenta N artículos 
+cada uno con su nombre, descripción, precio y disponibilidad, se requiere saber cuáles y 
+cuantos son los artículos que están disponible en su inventario y saber su descripción, nombre y precio 
+Nota la disponibilidad está dada en 1 disponible 0 no disponible 
